@@ -10,17 +10,17 @@ Cossu, Elena, and Caterina Froio. 2025. ‘How Terror Attacks Shape Political Ag
 
 Cossu, Elena. 2024. ‘Application of Natural Language Processing to the Electoral Manifestos of Parties Characterised by Populist Rhetoric in Central and Eastern Europe’. *Intersections. East European Journal of Society and Politics* 10(4): 6–33. doi:[10.17356/ieejsp.v10i4.1230](https://doi.org/10.17356/ieejsp.v10i4.1230).
 
-Cossu, E. (2023a). Clustering and Analysing Relevant Policy Dimensions of Populist, Left-Wing, Centrist, and Right-Wing Parties across Europe. Central European Journal of Public Policy, 17(1), 41–54. https://doi.org/10.2478/cejpp-2023-0004 [(GitHub Code)](https://github.com/ellcoss/PopulistParties)
+Cossu, E. (2023a). Clustering and Analysing Relevant Policy Dimensions of Populist, Left-Wing, Centrist, and Right-Wing Parties across Europe. Central European Journal of Public Policy, 17(1), 41–54. doi:[10.2478/cejpp-2023-0004](https://doi.org/10.2478/cejpp-2023-0004) [(GitHub Code)](https://github.com/ellcoss/PopulistParties)
 
-Cossu, E. (2023b). The Economic Effect Of Populist Rhetoric In Hungary. Online Journal of Modelling the New Europe, 41, 105–138. https://doi.org/10.24193/OJMNE.2023.41.05
+Cossu, E. (2023b). The Economic Effect Of Populist Rhetoric In Hungary. Online Journal of Modelling the New Europe, 41, 105–138. doi:[10.24193/OJMNE.2023.41.05](https://doi.org/10.24193/OJMNE.2023.41.05)
 
-Cossu, E. (2021). Understanding Contemporary Populism Through the Latin American Experience. AARMS – Academic and Applied Research in Military and Public Management Science, 20(3), Article 3. https://doi.org/10.32565/aarms.2021.3.4
+Cossu, E. (2021). Understanding Contemporary Populism Through the Latin American Experience. AARMS – Academic and Applied Research in Military and Public Management Science, 20(3), Article 3. doi:[10.32565/aarms.2021.3.4](https://doi.org/10.32565/aarms.2021.3.4)
 
-Borges Aguiar G. M., & Cossu E. (2019). The Gravity Model for Trade Theory. Köz-gazdaság, 14(3), Article 3. https://doi.org/10.14267/RETP2019.03.25
+Borges Aguiar G. M., & Cossu E. (2019). The Gravity Model for Trade Theory. Köz-gazdaság, 14(3), Article 3. doi:[10.14267/RETP2019.03.25](https://doi.org/10.14267/RETP2019.03.25)
 
 ## Book Chapters
 
-Cossu, E. (2025). 'The Effect of Policies of Populist Parties in Power on Economic Performance: The Case of Hungary'. In J. Kubik & R. C. M. Mole (Eds.), *The Anatomy of Right-Wing Populism: Dealing with Transformational Fatigue in Central and Eastern Europe* (Chapter 6). London: UCL Press. https://uclpress.co.uk/book/the-anatomy-of-right-wing-populism/
+Cossu, E. (2025). 'The Effect of Policies of Populist Parties in Power on Economic Performance: The Case of Hungary'. In J. Kubik & R. C. M. Mole (Eds.), *The Anatomy of Right-Wing Populism: Dealing with Transformational Fatigue in Central and Eastern Europe* (Chapter 6). London: UCL Press. <https://uclpress.co.uk/book/the-anatomy-of-right-wing-populism/>
 
 ## Preprints & Working Papers
 
@@ -40,13 +40,13 @@ Cossu, E., Froio, C., & Völker, T. 'Blurring the Boundaries: Conceptualizing an
 
 ## Reports
 
-Froio, C., Cossu, E., Lachat, R., Rovny, J.. 2026. “Illiberal Trajectories in Elite and Mass Politics in France.” AUTHLIB Country Papers 5. https://doi.org/10.60644/vphn-5z08
+Froio, C., Cossu, E., Lachat, R., Rovny, J.. 2026. “Illiberal Trajectories in Elite and Mass Politics in France.” AUTHLIB Country Papers 5. doi:[10.60644/vphn-5z08](https://doi.org/10.60644/vphn-5z08)
 
-Cossu, E., Cointet, J.-P., Froio, C., Lachat, R., & Rovny, J. (2023). Literature Review on How to Measure Illiberalism Using Text Data. SciencesPo. https://www.authlib.eu/literature-review-how-to-measure-illiberalism-using-text-data/
+Cossu, E., Cointet, J.-P., Froio, C., Lachat, R., & Rovny, J. (2023). Literature Review on How to Measure Illiberalism Using Text Data. SciencesPo. <https://www.authlib.eu/literature-review-how-to-measure-illiberalism-using-text-data/>
 
-Duysak, E., Thornton, I., Cossu, E., Martin, A., Martin, I., D’Arcy, Wishart, R., Philips, D., & Dimova, S. (2023). Yorkshire and Humber COVID-19 campaign pilot: Evaluation report (GOV-15058). UK Health Security Agency. https://assets.publishing.service.gov.uk/media/652fe1fc92895c000ddcb9c3/Yorkshire-and-Humber-COVID-19-campaign-pilot-evaluation-report.pdf
+Duysak, E., Thornton, I., Cossu, E., Martin, A., Martin, I., D’Arcy, Wishart, R., Philips, D., & Dimova, S. (2023). Yorkshire and Humber COVID-19 campaign pilot: Evaluation report (GOV-15058). UK Health Security Agency. <https://assets.publishing.service.gov.uk/media/652fe1fc92895c000ddcb9c3/Yorkshire-and-Humber-COVID-19-campaign-pilot-evaluation-report.pdf>
 
-Kerr, J., Morgan, MacNaboe, L., Cossu, E., Barton-Crosby, J., Fugard, A., & Sciarra, A. (2023). LNK Educate: Feasibility and pilot study. Youth Endowement Foundation. https://youthendowmentfund.org.uk/funding/evaluations/lnk-educate/
+Kerr, J., Morgan, MacNaboe, L., Cossu, E., Barton-Crosby, J., Fugard, A., & Sciarra, A. (2023). LNK Educate: Feasibility and pilot study. Youth Endowement Foundation. <https://youthendowmentfund.org.uk/funding/evaluations/lnk-educate/>
 
 ## Other Publications
 
