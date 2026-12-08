@@ -26,7 +26,7 @@ Cossu, E. (2025). 'The Effect of Policies of Populist Parties in Power on Econom
 
 Binelli, C., & Cossu, E. 2026. 'Women and AI: A Large-Scale, Validated Mapping of Women's Under-Represented and Under-Recognized Contributions to AI Research'. SocArXiv preprint. doi:[10.31235/osf.io/cxmk6_v1](https://osf.io/preprints/socarxiv/cxmk6_v1).
 
-Cossu, E. 2026. 'A Framework for Labelling Complex Political Concepts Using Open-Weight LLMs: Evidence from Illiberalism in European Party Communication'. Working paper.
+Cossu, E. 2026. '[A Framework for Labelling Complex Political Concepts Using Open-Weight LLMs: Evidence from Illiberalism in European Party Communication](files/cossu_2026_llm_framework.pdf)'. Submitted to *Political Analysis*.
 
 ## Under Review
 
